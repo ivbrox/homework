@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.block{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+}
+.top{
+    display: flex;
+    height: 70px;
+}
+.header{
+    flex: 0 0 25%;
+    background-color: #141a2e;
+}
+.menu{
+    flex-grow: 1;
+    background-color: #e8404f;
+}
+.hero{
+    height: 400px;
+    background-color: #4a86c5;
+}
+.middle{
+    display: flex;
+    height: 270px;
+}
+.main{
+    flex: 0 0 50%;
+    background-color: #253349;
+}
+.empty{
+    flex: 0 0 25%;
+    background-color: white;
+}
+.side{
+    flex: 0 0 25%;
+    display: flex;
+    flex-direction: column;
+}
+.image{
+    flex-grow: 1;
+    background-color: #bde3e3;
+    color: #555555;
+}
+.extra{
+    flex-grow: 1;
+    background-color: #4cbf91;
+    color: #1d5c46;
+}
+.banner{
+    height: 135px;
+    background-color: #fbd067;
+    color: #6b4c10;
+}
